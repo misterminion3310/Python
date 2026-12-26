@@ -1,7 +1,10 @@
 base = ["12345", "123456", "1232523"]
+is_run = True
 
-pass_user = input("Ввкдите пароль  ")
-for item in base:
-    if item == pass_user:
-        print("Добро пожаловать")
-    
+while is_run:
+    pass_user = input("Введите пароль  ")
+    for item in base:
+        if item == pass_user:
+            print("Пароль верный")
+            is_run = False
+            break
